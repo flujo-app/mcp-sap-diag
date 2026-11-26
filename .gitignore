@@ -1,0 +1,14 @@
+servers/**/node_modules/
+servers/**/.venv/
+servers/**/dist/
+**/.env
+**/.env.*
+!**/.env.example
+config/sap-trial-login.env
+captures/
+*.pcap
+*.pcapng
+*.etl
+__pycache__/
+*.pyc
+servers/mcp-sap-diag/*.exe
